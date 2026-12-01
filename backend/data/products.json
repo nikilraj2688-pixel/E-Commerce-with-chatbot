@@ -1,0 +1,3118 @@
+[
+  {
+    "id": "cloth-001",
+    "title": "Aurelia Pure Cotton Straight Kurti",
+    "brand": "Aurelia",
+    "category": "Clothing & Accessories",
+    "subcategory": "kurti",
+    "price": 899,
+    "originalPrice": 1499,
+    "discount": 40,
+    "rating": 4.4,
+    "reviewCount": 1240,
+    "description": "Breathable 100% pure cotton straight-fit kurti with delicate ethnic print, ideal for daily and office wear.",
+    "features": [
+      "100% Pure Cotton",
+      "3/4th Sleeves",
+      "Round Neck",
+      "Side Slits"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Mustard"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow, 10 AM - 6 PM",
+    "returnPolicy": "30-day easy returns",
+    "warranty": null,
+    "seller": "Aurelia Official Store",
+    "keywords": [
+      "kurti",
+      "kurtis",
+      "cotton kurti",
+      "ethnic wear",
+      "straight kurti",
+      "womens kurti"
+    ],
+    "synonyms": [
+      "kurta",
+      "tunic",
+      "indian wear"
+    ],
+    "imageUrl": "/images/products/cloth-001.jpg",
+    "material": "100% Cotton",
+    "fitType": "Regular Fit",
+    "careInstructions": "Machine wash cold with similar colors, gentle cycle. Do not bleach.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 36,
+          "cm": 91
+        },
+        "waist": {
+          "in": 30,
+          "cm": 76
+        },
+        "length": {
+          "in": 42,
+          "cm": 107
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 32,
+          "cm": 81
+        },
+        "length": {
+          "in": 42.5,
+          "cm": 108
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 43,
+          "cm": 109
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 43.5,
+          "cm": 110
+        }
+      }
+    },
+    "variants": {
+      "Red": {
+        "S": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "XL": {
+          "inStock": false,
+          "quantity": 0
+        }
+      },
+      "Blue": {
+        "S": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "M": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 4
+        }
+      },
+      "Mustard": {
+        "S": {
+          "inStock": true,
+          "quantity": 10
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 3
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-002",
+    "title": "Biba Floral Cotton Anarkali Kurti",
+    "brand": "Biba",
+    "category": "Clothing & Accessories",
+    "subcategory": "kurti",
+    "price": 1299,
+    "originalPrice": 1999,
+    "discount": 35,
+    "rating": 4.5,
+    "reviewCount": 860,
+    "description": "Flared cotton Anarkali kurti with floral motifs and comfortable breathable fabric.",
+    "features": [
+      "Flared Hem",
+      "Soft Cotton",
+      "Keyhole Neck",
+      "Festive & Casual"
+    ],
+    "colors": [
+      "Red",
+      "Pink",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "2 days",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "No warranty applicable",
+    "seller": "Biba Apparels",
+    "keywords": [
+      "kurti",
+      "kurtis",
+      "anarkali",
+      "cotton kurti",
+      "floral kurti"
+    ],
+    "synonyms": [
+      "kurta",
+      "ethnic dress"
+    ],
+    "imageUrl": "/images/products/cloth-002.jpg",
+    "material": "100% Cotton",
+    "fitType": "Flared Fit",
+    "careInstructions": "Hand wash or gentle machine wash. Dry in shade.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 36,
+          "cm": 91
+        },
+        "waist": {
+          "in": 30,
+          "cm": 76
+        },
+        "length": {
+          "in": 45,
+          "cm": 114
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 32,
+          "cm": 81
+        },
+        "length": {
+          "in": 45.5,
+          "cm": 116
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 46,
+          "cm": 117
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 46.5,
+          "cm": 118
+        }
+      }
+    },
+    "variants": {
+      "Red": {
+        "S": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 11
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 4
+        }
+      },
+      "Pink": {
+        "S": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "L": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 3
+        }
+      },
+      "White": {
+        "S": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 4
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-003",
+    "title": "Allen Solly Men's Slim Fit Black Shirt",
+    "brand": "Allen Solly",
+    "category": "Clothing & Accessories",
+    "subcategory": "shirt",
+    "price": 1199,
+    "originalPrice": 1799,
+    "discount": 33,
+    "rating": 4.3,
+    "reviewCount": 2150,
+    "description": "Crisp slim-fit formal and casual black shirt crafted from cotton-blend fabric.",
+    "features": [
+      "Slim Fit",
+      "Button-Down Collar",
+      "Full Sleeves",
+      "Wrinkle Resistant"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "6 months stitching warranty",
+    "seller": "Allen Solly Retail",
+    "keywords": [
+      "shirt",
+      "shirts",
+      "black shirt",
+      "formal shirt",
+      "mens shirt"
+    ],
+    "synonyms": [
+      "button down",
+      "dress shirt"
+    ],
+    "imageUrl": "/images/products/cloth-003.jpg",
+    "material": "65% Cotton, 35% Polyester",
+    "fitType": "Slim Fit",
+    "careInstructions": "Machine wash warm. Tumble dry low.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 28,
+          "cm": 71
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 29,
+          "cm": 74
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 38,
+          "cm": 97
+        },
+        "length": {
+          "in": 30,
+          "cm": 76
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 44,
+          "cm": 112
+        },
+        "waist": {
+          "in": 40,
+          "cm": 102
+        },
+        "length": {
+          "in": 31,
+          "cm": 79
+        }
+      }
+    },
+    "variants": {
+      "Black": {
+        "S": {
+          "inStock": true,
+          "quantity": 15
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 20
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 14
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 9
+        }
+      },
+      "White": {
+        "S": {
+          "inStock": true,
+          "quantity": 10
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 5
+        }
+      },
+      "Navy": {
+        "S": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "XL": {
+          "inStock": false,
+          "quantity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-004",
+    "title": "Levi's Classic Crew Neck T-Shirt",
+    "brand": "Levi's",
+    "category": "Clothing & Accessories",
+    "subcategory": "t-shirt",
+    "price": 699,
+    "originalPrice": 999,
+    "discount": 30,
+    "rating": 4.5,
+    "reviewCount": 3420,
+    "description": "Soft everyday cotton crew-neck t-shirt with signature Levi's logo print.",
+    "features": [
+      "100% Cotton Jersey",
+      "Crew Neck",
+      "Short Sleeves",
+      "Tagless Comfort"
+    ],
+    "colors": [
+      "Black",
+      "Grey",
+      "Blue"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": null,
+    "seller": "Levi's Official",
+    "keywords": [
+      "t-shirt",
+      "tshirt",
+      "tee",
+      "black tee",
+      "cotton t-shirt"
+    ],
+    "synonyms": [
+      "tee",
+      "tees",
+      "t shirt"
+    ],
+    "imageUrl": "/images/products/cloth-004.jpg",
+    "material": "100% Cotton",
+    "fitType": "Regular Fit",
+    "careInstructions": "Machine wash cold. Do not iron on print.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 36,
+          "cm": 91
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 27,
+          "cm": 69
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 28,
+          "cm": 71
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 38,
+          "cm": 97
+        },
+        "length": {
+          "in": 29,
+          "cm": 74
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 40,
+          "cm": 102
+        },
+        "length": {
+          "in": 30,
+          "cm": 76
+        }
+      }
+    },
+    "variants": {
+      "Black": {
+        "S": {
+          "inStock": true,
+          "quantity": 18
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 25
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 16
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 10
+        }
+      },
+      "Grey": {
+        "S": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 14
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 11
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 6
+        }
+      },
+      "Blue": {
+        "S": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 13
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 4
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-005",
+    "title": "US Polo Assn. Casual Linen Shirt",
+    "brand": "US Polo Assn.",
+    "category": "Clothing & Accessories",
+    "subcategory": "shirt",
+    "price": 1499,
+    "originalPrice": 2299,
+    "discount": 35,
+    "rating": 4.2,
+    "reviewCount": 640,
+    "description": "Lightweight linen-cotton casual shirt for summer comfort and smart-casual outings.",
+    "features": [
+      "Linen Blend",
+      "Breathable",
+      "Spread Collar",
+      "Chest Pocket"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Olive"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": false,
+    "deliveryEstimate": "3-4 days",
+    "returnPolicy": "15-day returns",
+    "warranty": "No warranty",
+    "seller": "USPA Fashion",
+    "keywords": [
+      "shirt",
+      "shirts",
+      "linen shirt",
+      "casual shirt",
+      "black shirt"
+    ],
+    "synonyms": [
+      "casual top",
+      "button up"
+    ],
+    "imageUrl": "/images/products/cloth-005.jpg",
+    "material": "55% Linen, 45% Cotton",
+    "fitType": "Regular Fit",
+    "careInstructions": "Dry clean recommended or gentle hand wash.",
+    "machineWashable": false,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 35,
+          "cm": 89
+        },
+        "length": {
+          "in": 28,
+          "cm": 71
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 37,
+          "cm": 94
+        },
+        "length": {
+          "in": 29,
+          "cm": 74
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 39,
+          "cm": 99
+        },
+        "length": {
+          "in": 30,
+          "cm": 76
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 44,
+          "cm": 112
+        },
+        "waist": {
+          "in": 41,
+          "cm": 104
+        },
+        "length": {
+          "in": 31,
+          "cm": 79
+        }
+      }
+    },
+    "variants": {
+      "White": {
+        "S": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 3
+        }
+      },
+      "Black": {
+        "S": {
+          "inStock": true,
+          "quantity": 4
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 2
+        }
+      },
+      "Olive": {
+        "S": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 4
+        },
+        "XL": {
+          "inStock": false,
+          "quantity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-006",
+    "title": "Levi's 511 Slim Fit Stretch Jeans",
+    "brand": "Levi's",
+    "category": "Clothing & Accessories",
+    "subcategory": "jeans",
+    "price": 2199,
+    "originalPrice": 3299,
+    "discount": 33,
+    "rating": 4.6,
+    "reviewCount": 4120,
+    "description": "Modern slim-fit denim jeans with added stretch for all-day mobility.",
+    "features": [
+      "Stretch Denim",
+      "5-Pocket Styling",
+      "Zip Fly",
+      "Mid Rise"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "1 year against manufacturing defects",
+    "seller": "Levi's Official",
+    "keywords": [
+      "jeans",
+      "denim",
+      "slim jeans",
+      "mens jeans"
+    ],
+    "synonyms": [
+      "denims",
+      "pants",
+      "trousers"
+    ],
+    "imageUrl": "/images/products/cloth-006.jpg",
+    "material": "98% Cotton, 2% Elastane",
+    "fitType": "Slim Fit",
+    "careInstructions": "Machine wash cold inside out. Do not tumble dry.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 36,
+          "cm": 91
+        },
+        "waist": {
+          "in": 30,
+          "cm": 76
+        },
+        "length": {
+          "in": 40,
+          "cm": 102
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 32,
+          "cm": 81
+        },
+        "length": {
+          "in": 41,
+          "cm": 104
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 42,
+          "cm": 107
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 42,
+          "cm": 107
+        }
+      }
+    },
+    "variants": {
+      "Blue": {
+        "S": {
+          "inStock": true,
+          "quantity": 10
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 15
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 8
+        }
+      },
+      "Black": {
+        "S": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 10
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-007",
+    "title": "Puma Essential Fleece Hoodie",
+    "brand": "Puma",
+    "category": "Clothing & Accessories",
+    "subcategory": "hoodie",
+    "price": 1799,
+    "originalPrice": 2999,
+    "discount": 40,
+    "rating": 4.4,
+    "reviewCount": 980,
+    "description": "Warm brushed fleece pullover hoodie with kangaroo pocket and adjustable drawstring hood.",
+    "features": [
+      "Brushed Fleece",
+      "Kangaroo Pocket",
+      "Ribbed Cuffs",
+      "Adjustable Hood"
+    ],
+    "colors": [
+      "Black",
+      "Grey",
+      "Red"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "3 months warranty",
+    "seller": "Puma Sports India",
+    "keywords": [
+      "hoodie",
+      "sweatshirt",
+      "winter wear",
+      "fleece hoodie"
+    ],
+    "synonyms": [
+      "pullover",
+      "jumper"
+    ],
+    "imageUrl": "/images/products/cloth-007.jpg",
+    "material": "80% Cotton, 20% Polyester Fleece",
+    "fitType": "Regular Fit",
+    "careInstructions": "Machine wash cold. Do not dry clean.",
+    "machineWashable": true,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 35,
+          "cm": 89
+        },
+        "length": {
+          "in": 27,
+          "cm": 69
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 37,
+          "cm": 94
+        },
+        "length": {
+          "in": 28,
+          "cm": 71
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 39,
+          "cm": 99
+        },
+        "length": {
+          "in": 29,
+          "cm": 74
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 44,
+          "cm": 112
+        },
+        "waist": {
+          "in": 41,
+          "cm": 104
+        },
+        "length": {
+          "in": 30,
+          "cm": 76
+        }
+      }
+    },
+    "variants": {
+      "Black": {
+        "S": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 14
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 11
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 6
+        }
+      },
+      "Grey": {
+        "S": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "L": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 4
+        }
+      },
+      "Red": {
+        "S": {
+          "inStock": true,
+          "quantity": 4
+        },
+        "M": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "L": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "XL": {
+          "inStock": true,
+          "quantity": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "cloth-008",
+    "title": "Fabindia Handloom Silk Kurta",
+    "brand": "Fabindia",
+    "category": "Clothing & Accessories",
+    "subcategory": "kurti",
+    "price": 2499,
+    "originalPrice": 2999,
+    "discount": 17,
+    "rating": 4.7,
+    "reviewCount": 410,
+    "description": "Elegant handloom silk-blend kurta for festive occasions.",
+    "features": [
+      "Handloom Silk",
+      "Mandarin Collar",
+      "Festive Wear"
+    ],
+    "colors": [
+      "Maroon",
+      "Gold"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stockStatus": "out_of_stock",
+    "inStock": false,
+    "prime": true,
+    "deliveryEstimate": "Currently unavailable",
+    "returnPolicy": "15-day returns",
+    "warranty": null,
+    "seller": "Fabindia Official",
+    "keywords": [
+      "kurta",
+      "kurti",
+      "silk kurta",
+      "handloom"
+    ],
+    "synonyms": [
+      "ethnic wear",
+      "tunic"
+    ],
+    "imageUrl": "/images/products/cloth-008.jpg",
+    "material": null,
+    "fitType": "Regular Fit",
+    "careInstructions": "Dry clean only.",
+    "machineWashable": false,
+    "sizeChart": {
+      "S": {
+        "chest": {
+          "in": 36,
+          "cm": 91
+        },
+        "waist": {
+          "in": 32,
+          "cm": 81
+        },
+        "length": {
+          "in": 41,
+          "cm": 104
+        }
+      },
+      "M": {
+        "chest": {
+          "in": 38,
+          "cm": 97
+        },
+        "waist": {
+          "in": 34,
+          "cm": 86
+        },
+        "length": {
+          "in": 42,
+          "cm": 107
+        }
+      },
+      "L": {
+        "chest": {
+          "in": 40,
+          "cm": 102
+        },
+        "waist": {
+          "in": 36,
+          "cm": 91
+        },
+        "length": {
+          "in": 43,
+          "cm": 109
+        }
+      },
+      "XL": {
+        "chest": {
+          "in": 42,
+          "cm": 107
+        },
+        "waist": {
+          "in": 38,
+          "cm": 97
+        },
+        "length": {
+          "in": 44,
+          "cm": 112
+        }
+      }
+    },
+    "variants": {
+      "Maroon": {
+        "S": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "M": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "L": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "XL": {
+          "inStock": false,
+          "quantity": 0
+        }
+      },
+      "Gold": {
+        "S": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "M": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "L": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "XL": {
+          "inStock": false,
+          "quantity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "shoe-001",
+    "title": "Nike Revolution 6 Running Shoes",
+    "brand": "Nike",
+    "category": "Shoes & Handbags",
+    "subcategory": "running shoes",
+    "price": 3295,
+    "originalPrice": 3695,
+    "discount": 11,
+    "rating": 4.5,
+    "reviewCount": 3210,
+    "description": "Lightweight cushioned running shoes with breathable mesh upper for daily runs.",
+    "features": [
+      "Breathable Mesh",
+      "Foam Midsole",
+      "Rubber Outsole",
+      "Lace-Up"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "6 months manufacturer warranty",
+    "seller": "Nike Official Store",
+    "keywords": [
+      "shoes",
+      "running shoes",
+      "sneakers",
+      "nike shoes",
+      "sports shoes"
+    ],
+    "synonyms": [
+      "sneakers",
+      "trainers",
+      "footwear"
+    ],
+    "imageUrl": "/images/products/shoe-001.jpg",
+    "material": "Mesh & Synthetic",
+    "sizeChart": {
+      "7": {
+        "uk": 7,
+        "us": 8,
+        "eu": 41,
+        "cm": 26
+      },
+      "8": {
+        "uk": 8,
+        "us": 9,
+        "eu": 42,
+        "cm": 27
+      },
+      "9": {
+        "uk": 9,
+        "us": 10,
+        "eu": 43,
+        "cm": 28
+      },
+      "10": {
+        "uk": 10,
+        "us": 11,
+        "eu": 44,
+        "cm": 29
+      }
+    },
+    "variants": {
+      "Black": {
+        "7": {
+          "inStock": true,
+          "quantity": 10
+        },
+        "8": {
+          "inStock": true,
+          "quantity": 14
+        },
+        "9": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "10": {
+          "inStock": true,
+          "quantity": 6
+        }
+      },
+      "Blue": {
+        "7": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "8": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "9": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "10": {
+          "inStock": false,
+          "quantity": 0
+        }
+      },
+      "White": {
+        "7": {
+          "inStock": true,
+          "quantity": 5
+        },
+        "8": {
+          "inStock": true,
+          "quantity": 7
+        },
+        "9": {
+          "inStock": true,
+          "quantity": 6
+        },
+        "10": {
+          "inStock": true,
+          "quantity": 4
+        },
+        "M": {
+          "inStock": false,
+          "quantity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "shoe-002",
+    "title": "Adidas Grand Court Sneakers",
+    "brand": "Adidas",
+    "category": "Shoes & Handbags",
+    "subcategory": "sneakers",
+    "price": 3999,
+    "originalPrice": 5599,
+    "discount": 29,
+    "rating": 4.6,
+    "reviewCount": 1890,
+    "description": "Classic court-inspired sneakers with Cloudfoam comfort sockliner.",
+    "features": [
+      "Cloudfoam Comfort",
+      "Synthetic Leather Upper",
+      "3-Stripes Design"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "3 months manufacturer warranty",
+    "seller": "Adidas India",
+    "keywords": [
+      "sneakers",
+      "shoes",
+      "adidas sneakers",
+      "casual shoes",
+      "white sneakers"
+    ],
+    "synonyms": [
+      "trainers",
+      "kicks",
+      "footwear"
+    ],
+    "imageUrl": "/images/products/shoe-002.jpg",
+    "material": "Synthetic Leather",
+    "sizeChart": {
+      "7": {
+        "uk": 7,
+        "us": 8,
+        "eu": 40.5,
+        "cm": 25.5
+      },
+      "8": {
+        "uk": 8,
+        "us": 9,
+        "eu": 42,
+        "cm": 26.5
+      },
+      "9": {
+        "uk": 9,
+        "us": 10,
+        "eu": 43.5,
+        "cm": 27.5
+      },
+      "10": {
+        "uk": 10,
+        "us": 11,
+        "eu": 44.5,
+        "cm": 28.5
+      }
+    },
+    "variants": {
+      "White": {
+        "7": {
+          "inStock": true,
+          "quantity": 12
+        },
+        "8": {
+          "inStock": true,
+          "quantity": 15
+        },
+        "9": {
+          "inStock": true,
+          "quantity": 11
+        },
+        "10": {
+          "inStock": true,
+          "quantity": 8
+        }
+      },
+      "Black": {
+        "7": {
+          "inStock": true,
+          "quantity": 9
+        },
+        "8": {
+          "inStock": true,
+          "quantity": 11
+        },
+        "9": {
+          "inStock": true,
+          "quantity": 8
+        },
+        "10": {
+          "inStock": true,
+          "quantity": 5
+        }
+      }
+    }
+  },
+  {
+    "id": "shoe-004",
+    "title": "Skechers Go Walk Slip-On Sneakers",
+    "brand": "Skechers",
+    "category": "Shoes & Handbags",
+    "subcategory": "sneakers",
+    "price": 3499,
+    "originalPrice": 4499,
+    "discount": 22,
+    "rating": 4.7,
+    "reviewCount": 1450,
+    "description": "Ultra-lightweight slip-on walking shoes with Air-Cooled Goga Mat insole.",
+    "features": [
+      "Slip-On",
+      "Air-Cooled Insole",
+      "Lightweight"
+    ],
+    "colors": [
+      "Grey",
+      "Navy"
+    ],
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "stockStatus": "out_of_stock",
+    "inStock": false,
+    "prime": true,
+    "deliveryEstimate": "Currently unavailable",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "6 months warranty",
+    "seller": "Skechers Retail",
+    "keywords": [
+      "walking shoes",
+      "sneakers",
+      "slip on shoes",
+      "skechers"
+    ],
+    "synonyms": [
+      "trainers",
+      "footwear"
+    ],
+    "imageUrl": "/images/products/shoe-004.jpg",
+    "material": "Knit Mesh",
+    "sizeChart": {
+      "7": {
+        "uk": 7,
+        "us": 8,
+        "eu": 41,
+        "cm": 26
+      },
+      "8": {
+        "uk": 8,
+        "us": 9,
+        "eu": 42,
+        "cm": 27
+      },
+      "9": {
+        "uk": 9,
+        "us": 10,
+        "eu": 43,
+        "cm": 28
+      },
+      "10": {
+        "uk": 10,
+        "us": 11,
+        "eu": 44,
+        "cm": 29
+      }
+    },
+    "variants": {
+      "Grey": {
+        "7": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "8": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "9": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "10": {
+          "inStock": false,
+          "quantity": 0
+        }
+      },
+      "Navy": {
+        "7": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "8": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "9": {
+          "inStock": false,
+          "quantity": 0
+        },
+        "10": {
+          "inStock": false,
+          "quantity": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "elec-001",
+    "title": "Samsung Galaxy M35 5G (8GB RAM, 128GB)",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "phone",
+    "price": 14499,
+    "originalPrice": 19999,
+    "discount": 28,
+    "rating": 4.4,
+    "reviewCount": 5620,
+    "description": "5G smartphone with 6.6-inch Super AMOLED 120Hz display, 8GB RAM, and massive 6000mAh battery.",
+    "features": [
+      "6000mAh Battery",
+      "120Hz Super AMOLED",
+      "50MP OIS Camera",
+      "5G Ready"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Grey"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "7-day replacement",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Samsung India",
+    "keywords": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "samsung",
+      "5g phone",
+      "8gb ram"
+    ],
+    "synonyms": [
+      "mobile",
+      "cellphone",
+      "handset"
+    ],
+    "imageUrl": "/images/products/elec-001.jpg",
+    "specs": {
+      "ram": "8GB",
+      "storage": "128GB",
+      "battery": "6000mAh",
+      "display": "6.6-inch Super AMOLED 120Hz",
+      "processor": "Exynos 1380"
+    }
+  },
+  {
+    "id": "elec-003",
+    "title": "Samsung Galaxy A15 5G (6GB RAM, 128GB)",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subcategory": "phone",
+    "price": 13499,
+    "originalPrice": 17999,
+    "discount": 25,
+    "rating": 4.2,
+    "reviewCount": 2190,
+    "description": "Affordable Samsung 5G phone with vibrant Super AMOLED display and 5000mAh battery.",
+    "features": [
+      "Super AMOLED",
+      "50MP Camera",
+      "5000mAh Battery"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "7-day replacement",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Samsung India",
+    "keywords": [
+      "phone",
+      "smartphone",
+      "mobile",
+      "samsung",
+      "6gb ram"
+    ],
+    "synonyms": [
+      "mobile",
+      "cellphone"
+    ],
+    "imageUrl": "/images/products/elec-003.jpg",
+    "specs": {
+      "ram": "6GB",
+      "storage": "128GB",
+      "battery": "5000mAh",
+      "display": "6.5-inch Super AMOLED",
+      "processor": "Dimensity 6100+"
+    }
+  },
+  {
+    "id": "elec-004",
+    "title": "Sony WH-CH720N Wireless Noise Cancelling Headphones",
+    "brand": "Sony",
+    "category": "Electronics",
+    "subcategory": "headphones",
+    "price": 8990,
+    "originalPrice": 14990,
+    "discount": 40,
+    "rating": 4.6,
+    "reviewCount": 3180,
+    "description": "Lightweight wireless over-ear headphones with Active Noise Cancellation and 35-hour battery.",
+    "features": [
+      "Active Noise Cancellation",
+      "35-Hour Battery",
+      "Multipoint Connection"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "7-day replacement",
+    "warranty": "1 year Sony India warranty",
+    "seller": "Sony Center",
+    "keywords": [
+      "headphones",
+      "wireless headphones",
+      "anc",
+      "sony",
+      "bluetooth headphones"
+    ],
+    "synonyms": [
+      "earphones",
+      "headset"
+    ],
+    "imageUrl": "/images/products/elec-004.jpg",
+    "specs": {
+      "battery": "35 hours",
+      "connectivity": "Bluetooth 5.2",
+      "weight": "192g",
+      "anc": "Yes"
+    }
+  },
+  {
+    "id": "elec-005",
+    "title": "HP Pavilion 15 Laptop (16GB RAM, 512GB SSD)",
+    "brand": "HP",
+    "category": "Computers & Accessories",
+    "subcategory": "laptop",
+    "price": 54990,
+    "originalPrice": 68990,
+    "discount": 20,
+    "rating": 4.4,
+    "reviewCount": 1120,
+    "description": "15.6-inch Full HD laptop powered by Intel Core i5 12th Gen, 16GB RAM, and 512GB NVMe SSD.",
+    "features": [
+      "Intel Core i5 12th Gen",
+      "16GB RAM",
+      "512GB SSD",
+      "Backlit Keyboard"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "2 days",
+    "returnPolicy": "7-day replacement",
+    "warranty": "1 year onsite warranty",
+    "seller": "HP World",
+    "keywords": [
+      "laptop",
+      "hp laptop",
+      "notebook",
+      "16gb ram"
+    ],
+    "synonyms": [
+      "notebook",
+      "computer"
+    ],
+    "imageUrl": "/images/products/elec-005.jpg",
+    "specs": {
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "15.6-inch FHD IPS",
+      "battery": "8 hours",
+      "processor": "Intel Core i5-1235U"
+    }
+  },
+  {
+    "id": "book-001",
+    "title": "Atomic Habits by James Clear",
+    "brand": "Penguin Random House",
+    "category": "Books",
+    "subcategory": "self-help",
+    "price": 499,
+    "originalPrice": 799,
+    "discount": 38,
+    "rating": 4.8,
+    "reviewCount": 24500,
+    "description": "An easy and proven way to build good habits and break bad ones.",
+    "features": [
+      "Paperback",
+      "320 Pages",
+      "International Bestseller"
+    ],
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day replacement",
+    "warranty": null,
+    "seller": "Cocoblu Retail",
+    "keywords": [
+      "book",
+      "books",
+      "atomic habits",
+      "self help",
+      "james clear"
+    ],
+    "synonyms": [
+      "novel",
+      "paperback"
+    ],
+    "imageUrl": "/images/products/book-001.jpg"
+  },
+  {
+    "id": "book-002",
+    "title": "The Psychology of Money by Morgan Housel",
+    "brand": "Jaico Publishing",
+    "category": "Books",
+    "subcategory": "finance",
+    "price": 349,
+    "originalPrice": 499,
+    "discount": 30,
+    "rating": 4.7,
+    "reviewCount": 18200,
+    "description": "Timeless lessons on wealth, greed, and happiness.",
+    "features": [
+      "Paperback",
+      "252 Pages",
+      "Finance Bestseller"
+    ],
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day replacement",
+    "warranty": null,
+    "seller": "Cocoblu Retail",
+    "keywords": [
+      "book",
+      "books",
+      "psychology of money",
+      "finance book",
+      "morgan housel"
+    ],
+    "synonyms": [
+      "paperback"
+    ],
+    "imageUrl": "/images/products/book-002.jpg"
+  },
+  {
+    "id": "home-001",
+    "title": "Prestige Iris 750W Mixer Grinder",
+    "brand": "Prestige",
+    "category": "Appliances",
+    "subcategory": "kitchen",
+    "price": 2999,
+    "originalPrice": 4595,
+    "discount": 35,
+    "rating": 4.3,
+    "reviewCount": 6700,
+    "description": "750-watt powerful motor mixer grinder with 3 stainless steel jars and 1 juicer jar.",
+    "features": [
+      "750W Motor",
+      "4 Jars Included",
+      "Overload Protection"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day replacement",
+    "warranty": "2 years manufacturer warranty",
+    "seller": "TTK Prestige",
+    "keywords": [
+      "mixer",
+      "grinder",
+      "kitchen",
+      "home",
+      "prestige"
+    ],
+    "synonyms": [
+      "blender",
+      "appliance"
+    ],
+    "imageUrl": "/images/products/home-001.jpg",
+    "capacity": "750W / 4 Jars",
+    "energyRating": "N/A"
+  },
+  {
+    "id": "home-002",
+    "title": "Wakefit Orthopedic Memory Foam Pillow",
+    "brand": "Wakefit",
+    "category": "Home & Kitchen",
+    "subcategory": "bedding",
+    "price": 799,
+    "originalPrice": 1299,
+    "discount": 38,
+    "rating": 4.4,
+    "reviewCount": 9800,
+    "description": "Ergonomic memory foam pillow with breathable removable cover.",
+    "features": [
+      "Memory Foam",
+      "Removable Washable Cover",
+      "Neck Support"
+    ],
+    "colors": [
+      "White"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "30-day easy returns",
+    "warranty": "1 year warranty",
+    "seller": "Wakefit Innovations",
+    "keywords": [
+      "pillow",
+      "memory foam",
+      "bedding",
+      "home"
+    ],
+    "synonyms": [
+      "cushion"
+    ],
+    "imageUrl": "/images/products/home-002.jpg",
+    "material": "Memory Foam & Cotton Cover",
+    "machineWashable": true
+  },
+  {
+    "id": "home-003",
+    "title": "Philips 9W Smart Wi-Fi LED Bulb",
+    "brand": "Philips",
+    "category": "Tools & Home Improvement",
+    "subcategory": "lighting",
+    "price": 599,
+    "originalPrice": 999,
+    "discount": 40,
+    "rating": 4.3,
+    "reviewCount": 3100,
+    "description": "16 million colors smart LED bulb compatible with Alexa and Google Assistant.",
+    "features": [
+      "16M Colors",
+      "Wi-Fi Enabled",
+      "Voice Control"
+    ],
+    "colors": [
+      "White"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day replacement",
+    "warranty": "1 year warranty",
+    "seller": "Signify Innovations",
+    "keywords": [
+      "bulb",
+      "led bulb",
+      "smart bulb",
+      "philips",
+      "home"
+    ],
+    "synonyms": [
+      "light",
+      "lamp"
+    ],
+    "imageUrl": "/images/products/home-003.jpg"
+  },
+  {
+    "id": "groc-002",
+    "title": "Nescafe Classic Instant Coffee (200g)",
+    "brand": "Nescafe",
+    "category": "Grocery & Gourmet Foods",
+    "subcategory": "beverages",
+    "price": 549,
+    "originalPrice": 620,
+    "discount": 11,
+    "rating": 4.6,
+    "reviewCount": 7800,
+    "description": "100% pure instant coffee powder for a rich, bold cup every morning.",
+    "features": [
+      "100% Pure Coffee",
+      "200g Glass Jar",
+      "Rich Aroma"
+    ],
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "Non-returnable",
+    "warranty": null,
+    "seller": "Nestle India",
+    "keywords": [
+      "coffee",
+      "nescafe",
+      "instant coffee",
+      "grocery"
+    ],
+    "synonyms": [
+      "beverage",
+      "drink"
+    ],
+    "imageUrl": "/images/products/groc-002.jpg"
+  },
+  {
+    "colors": [
+      "Black",
+      "Grey"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Logitech Official",
+    "keywords": [
+      "mice",
+      "computers & accessories",
+      "logitech"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/comp-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "comp-002",
+    "title": "Logitech MX Master 3S Wireless Mouse",
+    "brand": "Logitech",
+    "category": "Computers & Accessories",
+    "subcategory": "mice",
+    "price": 8995,
+    "originalPrice": 10995,
+    "description": "Ergonomic wireless performance mouse with 8000 DPI sensor and quiet clicks.",
+    "specs": {
+      "connectivity": "Bluetooth / Logi Bolt",
+      "dpi": "8000"
+    },
+    "discount": 18
+  },
+  {
+    "colors": [
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Keychron Official",
+    "keywords": [
+      "keyboards",
+      "computers & accessories",
+      "keychron"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/comp-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "comp-003",
+    "title": "Keychron K2 Mechanical Keyboard",
+    "brand": "Keychron",
+    "category": "Computers & Accessories",
+    "subcategory": "keyboards",
+    "price": 7499,
+    "originalPrice": 8999,
+    "description": "Compact 75% wireless mechanical keyboard with RGB backlight.",
+    "specs": {
+      "connectivity": "Bluetooth / USB-C",
+      "switches": "Gateron Brown"
+    },
+    "discount": 17
+  },
+  {
+    "colors": [
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "5 years warranty",
+    "seller": "Hawkins Official",
+    "keywords": [
+      "cookware",
+      "home & kitchen",
+      "hawkins"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/home-004.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "home-004",
+    "title": "Hawkins Contura 3L Pressure Cooker",
+    "brand": "Hawkins",
+    "category": "Home & Kitchen",
+    "subcategory": "cookware",
+    "price": 1650,
+    "originalPrice": 1950,
+    "description": "Hard anodized aluminium pressure cooker for fast and even cooking.",
+    "material": "Hard Anodized Aluminium",
+    "discount": 15
+  },
+  {
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year on product, 10 years on compressor",
+    "seller": "LG Official",
+    "keywords": [
+      "refrigerators",
+      "refrigerator",
+      "fridge",
+      "lg fridge"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/app-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "app-002",
+    "title": "LG 242L 3 Star Frost-Free Refrigerator",
+    "brand": "LG",
+    "category": "Appliances",
+    "subcategory": "refrigerators",
+    "price": 24990,
+    "originalPrice": 30990,
+    "description": "Smart inverter frost-free double door refrigerator.",
+    "capacity": "242 Litres",
+    "energyRating": "3 Star",
+    "discount": 19
+  },
+  {
+    "colors": [
+      "White"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year comprehensive, 5 years compressor",
+    "seller": "Voltas Official",
+    "keywords": [
+      "air conditioners",
+      "ac",
+      "1.5 ton ac",
+      "split ac"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/app-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "app-003",
+    "title": "Voltas 1.5 Ton 3 Star Split AC",
+    "brand": "Voltas",
+    "category": "Appliances",
+    "subcategory": "air conditioners",
+    "price": 31990,
+    "originalPrice": 45990,
+    "description": "1.5 Ton inverter split air conditioner with copper condenser.",
+    "capacity": "1.5 Ton",
+    "energyRating": "3 Star",
+    "discount": 30
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "Cetaphil Official",
+    "keywords": [
+      "skincare",
+      "beauty & personal care",
+      "cetaphil"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/beau-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "beau-001",
+    "title": "Cetaphil Gentle Skin Cleanser (250ml)",
+    "brand": "Cetaphil",
+    "category": "Beauty & Personal Care",
+    "subcategory": "skincare",
+    "price": 549,
+    "originalPrice": 649,
+    "description": "Soap-free, fragrance-free daily facial cleanser for sensitive skin.",
+    "discount": 15
+  },
+  {
+    "colors": [
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "2 years Philips India warranty",
+    "seller": "Philips Official",
+    "keywords": [
+      "grooming",
+      "beauty & personal care",
+      "philips"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/beau-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "beau-003",
+    "title": "Philips Beard Trimmer Series 3000",
+    "brand": "Philips",
+    "category": "Beauty & Personal Care",
+    "subcategory": "grooming",
+    "price": 1499,
+    "originalPrice": 1995,
+    "description": "Cordless beard trimmer with 20 lock-in length settings.",
+    "discount": 25
+  },
+  {
+    "colors": [
+      "Blue",
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Boldfit Official",
+    "keywords": [
+      "yoga mats",
+      "sports, fitness & outdoors",
+      "boldfit"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/sprt-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "sprt-003",
+    "title": "Boldfit 6mm EVA Yoga Mat",
+    "brand": "Boldfit",
+    "category": "Sports, Fitness & Outdoors",
+    "subcategory": "yoga mats",
+    "price": 699,
+    "originalPrice": 1299,
+    "description": "Anti-slip 6mm thick yoga mat with carrying strap.",
+    "discount": 46
+  },
+  {
+    "colors": [
+      "Black",
+      "Red"
+    ],
+    "sizes": [],
+    "stockStatus": "out_of_stock",
+    "inStock": false,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Hero Official",
+    "keywords": [
+      "bicycles",
+      "sports, fitness & outdoors",
+      "hero"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/sprt-004.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "sprt-004",
+    "title": "Hero Sprint 26T Mountain Bicycle",
+    "brand": "Hero",
+    "category": "Sports, Fitness & Outdoors",
+    "subcategory": "bicycles",
+    "price": 8999,
+    "originalPrice": 11499,
+    "description": "26-inch single-speed mountain bike with front suspension.",
+    "discount": 22
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Hasbro Official",
+    "keywords": [
+      "board games",
+      "toys & games",
+      "hasbro"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/toy-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "toy-001",
+    "title": "Monopoly Classic Board Game",
+    "brand": "Hasbro",
+    "category": "Toys & Games",
+    "subcategory": "board games",
+    "price": 899,
+    "originalPrice": 1199,
+    "description": "Fast-dealing property trading family board game.",
+    "discount": 25
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "LEGO Official",
+    "keywords": [
+      "building blocks",
+      "toys & games",
+      "lego"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/toy-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "toy-002",
+    "title": "LEGO Classic Creative Brick Box",
+    "brand": "LEGO",
+    "category": "Toys & Games",
+    "subcategory": "building blocks",
+    "price": 2499,
+    "originalPrice": 2999,
+    "description": "484-piece LEGO building blocks set for creative play.",
+    "discount": 17
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "Pampers Official",
+    "keywords": [
+      "diapers",
+      "baby products",
+      "pampers"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/baby-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "baby-001",
+    "title": "Pampers Active Baby Diapers (Large, 64 Count)",
+    "brand": "Pampers",
+    "category": "Baby Products",
+    "subcategory": "diapers",
+    "price": 999,
+    "originalPrice": 1299,
+    "description": "Soft breathable diapers with up to 12 hours dryness.",
+    "discount": 23
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Philips Avent Official",
+    "keywords": [
+      "feeding accessories",
+      "baby products",
+      "philips avent"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/baby-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "baby-002",
+    "title": "Philips Avent Anti-Colic Feeding Bottle",
+    "brand": "Philips Avent",
+    "category": "Baby Products",
+    "subcategory": "feeding accessories",
+    "price": 449,
+    "originalPrice": 549,
+    "description": "260ml BPA-free baby feeding bottle.",
+    "discount": 18
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "India Gate Official",
+    "keywords": [
+      "rice",
+      "grocery & gourmet foods",
+      "india gate"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/groc-004.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "groc-004",
+    "title": "India Gate Basmati Rice (5kg)",
+    "brand": "India Gate",
+    "category": "Grocery & Gourmet Foods",
+    "subcategory": "rice",
+    "price": 549,
+    "originalPrice": 699,
+    "description": "Aged long-grain basmati rice for biryani and daily meals.",
+    "weight": "5 kg",
+    "expiry": "12 months",
+    "ingredients": "100% Basmati Rice",
+    "discount": 21
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "3M Official",
+    "keywords": [
+      "cleaning products",
+      "car & motorbike",
+      "3m"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/car-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "car-001",
+    "title": "3M Car Wash Shampoo (500ml)",
+    "brand": "3M",
+    "category": "Car & Motorbike",
+    "subcategory": "cleaning products",
+    "price": 349,
+    "originalPrice": 450,
+    "description": "pH-neutral rich foam car wash shampoo.",
+    "discount": 22
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Portronics Official",
+    "keywords": [
+      "vehicle accessories",
+      "car & motorbike",
+      "portronics"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/car-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "car-002",
+    "title": "Portronics Clamp M2 Car Phone Holder",
+    "brand": "Portronics",
+    "category": "Car & Motorbike",
+    "subcategory": "vehicle accessories",
+    "price": 499,
+    "originalPrice": 799,
+    "description": "Dashboard & windshield suction mount for smartphones.",
+    "discount": 38
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "Pedigree Official",
+    "keywords": [
+      "pet food",
+      "pet supplies",
+      "pedigree"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/pet-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "pet-001",
+    "title": "Pedigree Adult Dry Dog Food (3kg)",
+    "brand": "Pedigree",
+    "category": "Pet Supplies",
+    "subcategory": "pet food",
+    "price": 699,
+    "originalPrice": 820,
+    "description": "Complete and balanced chicken & vegetables nutrition for adult dogs.",
+    "discount": 15
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "AmazonBasics Official",
+    "keywords": [
+      "bowls",
+      "pet supplies",
+      "amazonbasics"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/pet-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "pet-003",
+    "title": "AmazonBasics Stainless Steel Pet Bowl",
+    "brand": "AmazonBasics",
+    "category": "Pet Supplies",
+    "subcategory": "bowls",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "Anti-skid stainless steel feeding bowl for dogs and cats.",
+    "discount": 33
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "Classmate Official",
+    "keywords": [
+      "notebooks",
+      "office products",
+      "classmate"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/off-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "off-001",
+    "title": "Classmate Pulse Spiral Notebook (Pack of 3)",
+    "brand": "Classmate",
+    "category": "Office Products",
+    "subcategory": "notebooks",
+    "price": 299,
+    "originalPrice": 360,
+    "description": "300-page single-line spiral notebooks.",
+    "discount": 17
+  },
+  {
+    "colors": [
+      "Silver"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Parker Official",
+    "keywords": [
+      "pens",
+      "office products",
+      "parker"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/off-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "off-002",
+    "title": "Parker Vector Stainless Steel Ball Pen",
+    "brand": "Parker",
+    "category": "Office Products",
+    "subcategory": "pens",
+    "price": 450,
+    "originalPrice": 550,
+    "description": "Classic stainless steel body ballpoint pen.",
+    "discount": 18
+  },
+  {
+    "colors": [
+      "Brown",
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Titan Official",
+    "keywords": [
+      "wristwatches",
+      "watches & jewellery",
+      "titan"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/watch-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "watch-001",
+    "title": "Titan Neo Analog Men’s Watch",
+    "brand": "Titan",
+    "category": "Watches & Jewellery",
+    "subcategory": "wristwatches",
+    "price": 3495,
+    "originalPrice": 4495,
+    "description": "Classic leather strap analog wristwatch with water resistance.",
+    "material": "Leather & Stainless Steel",
+    "dimensions": "42mm Case",
+    "discount": 22
+  },
+  {
+    "colors": [
+      "Silver",
+      "Gold"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Casio Official",
+    "keywords": [
+      "wristwatches",
+      "watches & jewellery",
+      "casio"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/watch-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "watch-003",
+    "title": "Casio Vintage Digital Watch",
+    "brand": "Casio",
+    "category": "Watches & Jewellery",
+    "subcategory": "wristwatches",
+    "price": 1695,
+    "originalPrice": 1995,
+    "description": "Iconic retro stainless steel digital wristwatch.",
+    "material": "Stainless Steel",
+    "dimensions": "36mm Case",
+    "discount": 15
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": null,
+    "seller": "Ugaoo Official",
+    "keywords": [
+      "plants",
+      "garden & outdoors",
+      "ugaoo"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/gard-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "gard-001",
+    "title": "Ugaoo Money Plant in Ceramic Pot",
+    "brand": "Ugaoo",
+    "category": "Garden & Outdoors",
+    "subcategory": "plants",
+    "price": 399,
+    "originalPrice": 599,
+    "description": "Live air-purifying indoor money plant in a white ceramic pot.",
+    "discount": 33
+  },
+  {
+    "colors": [],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Kraft Seeds Official",
+    "keywords": [
+      "gardening tools",
+      "garden & outdoors",
+      "kraft seeds"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/gard-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "gard-003",
+    "title": "Kraft Seeds 5-Piece Gardening Tool Kit",
+    "brand": "Kraft Seeds",
+    "category": "Garden & Outdoors",
+    "subcategory": "gardening tools",
+    "price": 599,
+    "originalPrice": 899,
+    "description": "Trowel, cultivator, weeder, fork, and pruner set.",
+    "discount": 33
+  },
+  {
+    "colors": [
+      "Brown"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Yamaha Official",
+    "keywords": [
+      "guitars",
+      "musical instruments",
+      "yamaha"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/mus-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "mus-001",
+    "title": "Yamaha F280 Acoustic Guitar",
+    "brand": "Yamaha",
+    "category": "Musical Instruments",
+    "subcategory": "guitars",
+    "price": 7490,
+    "originalPrice": 8990,
+    "description": "Full-size 40-inch spruce top acoustic guitar.",
+    "discount": 17
+  },
+  {
+    "colors": [
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Boya Official",
+    "keywords": [
+      "microphones",
+      "musical instruments",
+      "boya"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/mus-003.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "mus-003",
+    "title": "Boya BY-M1 Lavalier Condenser Microphone",
+    "brand": "Boya",
+    "category": "Musical Instruments",
+    "subcategory": "microphones",
+    "price": 799,
+    "originalPrice": 1299,
+    "description": "Omnidirectional clip-on microphone for cameras and smartphones.",
+    "discount": 38
+  },
+  {
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Sony Official",
+    "keywords": [
+      "controllers",
+      "video games",
+      "sony"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/game-001.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "game-001",
+    "title": "Sony PlayStation 5 DualSense Wireless Controller",
+    "brand": "Sony",
+    "category": "Video Games",
+    "subcategory": "controllers",
+    "price": 5990,
+    "originalPrice": 6490,
+    "description": "Haptic feedback and adaptive triggers wireless PS5 controller.",
+    "discount": 8
+  },
+  {
+    "colors": [
+      "White"
+    ],
+    "sizes": [],
+    "stockStatus": "out_of_stock",
+    "inStock": false,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Nintendo Official",
+    "keywords": [
+      "consoles",
+      "video games",
+      "nintendo"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/game-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "game-002",
+    "title": "Nintendo Switch OLED Console (64GB)",
+    "brand": "Nintendo",
+    "category": "Video Games",
+    "subcategory": "consoles",
+    "price": 31999,
+    "originalPrice": 36999,
+    "description": "7-inch OLED screen handheld and TV gaming console.",
+    "discount": 14
+  },
+  {
+    "colors": [
+      "Blue"
+    ],
+    "sizes": [],
+    "stockStatus": "in_stock",
+    "inStock": true,
+    "prime": true,
+    "deliveryEstimate": "Tomorrow",
+    "returnPolicy": "10-day easy returns",
+    "warranty": "1 year manufacturer warranty",
+    "seller": "Bosch Official",
+    "keywords": [
+      "hardware",
+      "tools & home improvement",
+      "bosch"
+    ],
+    "synonyms": [],
+    "imageUrl": "/images/products/tool-002.jpg",
+    "rating": 4.3,
+    "reviewCount": 450,
+    "features": [
+      "Top Rated",
+      "Quality Assured"
+    ],
+    "id": "tool-002",
+    "title": "Bosch GSB 500W Impact Drill Kit",
+    "brand": "Bosch",
+    "category": "Tools & Home Improvement",
+    "subcategory": "hardware",
+    "price": 2999,
+    "originalPrice": 4499,
+    "description": "500W corded impact drill with 100-piece accessory kit.",
+    "discount": 33
+  }
+]
