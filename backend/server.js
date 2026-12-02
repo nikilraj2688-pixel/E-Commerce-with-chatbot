@@ -38,7 +38,7 @@ export function createApp() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const PORT = process.env.PORT || 5000;
+  const PORT = process.env.PORT || 8080;
   const app = createApp();
   app.listen(PORT, () => {
     console.log(`Amazon Shopping Assistant API running on http://localhost:${PORT}`);
