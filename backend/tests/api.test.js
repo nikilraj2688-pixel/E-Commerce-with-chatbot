@@ -50,4 +50,27 @@ describe('Phase 4: Express API (Supertest)', () => {
     expect(res.body).toHaveProperty('items');
     expect(res.body).toHaveProperty('total');
   });
+
+  it('GET /api/xyz returns JSON 404, not index.html', async () => {
+    const res = await request(app).get('/api/xyz');
+    expect(res.status).toBe(404);
+    expect(res.headers['content-type']).toMatch(/json/);
+    expect(res.body.error).toBe('API route not found');
+  });
+
+  it('GET / and SPA fallback return React index.html', async () => {
+    const resHome = await request(app).get('/');
+    expect(resHome.status).toBe(200);
+    expect(resHome.text).toContain('<div id="root"></div>');
+
+    const resSpa = await request(app).get('/some/unknown/path');
+    expect(resSpa.status).toBe(200);
+    expect(resSpa.text).toContain('<div id="root"></div>');
+  });
+
+  it('GET /images/products/cloth-005.jpg serves the product image', async () => {
+    const res = await request(app).get('/images/products/cloth-005.jpg');
+    expect(res.status).toBe(200);
+    expect(res.headers['content-type']).toMatch(/image\//);
+  });
 });

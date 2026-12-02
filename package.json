@@ -6,6 +6,8 @@
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:backend": "npm --prefix backend run dev",
     "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "node backend/server.js",
     "test": "npm --prefix backend test",
     "accuracy": "npm --prefix backend run accuracy",
     "validate:data": "npm --prefix backend run validate:data",

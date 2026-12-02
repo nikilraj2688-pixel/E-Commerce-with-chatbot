@@ -1,4 +1,16 @@
 const sessions = new Map();
+const SESSION_TTL_MS = 60 * 60 * 1000; // 1 hour
+
+// Periodic cleanup of expired in-memory sessions (single-instance deployment)
+const cleanupTimer = setInterval(() => {
+  const now = Date.now();
+  for (const [id, sess] of sessions.entries()) {
+    if (now - (sess.lastAccessed || 0) > SESSION_TTL_MS) {
+      sessions.delete(id);
+    }
+  }
+}, 15 * 60 * 1000);
+cleanupTimer.unref();
 
 export function getSession(sessionId = 'default') {
   const id = String(sessionId || 'default');
@@ -12,10 +24,13 @@ export function getSession(sessionId = 'default') {
       lastIntent: null,
       pendingAction: null,
       turns: [],
-      cart: []
+      cart: [],
+      lastAccessed: Date.now()
     });
   }
-  return sessions.get(id);
+  const session = sessions.get(id);
+  session.lastAccessed = Date.now();
+  return session;
 }
 
 export function clearSession(sessionId = 'default') {
